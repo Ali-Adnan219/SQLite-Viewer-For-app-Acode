@@ -1,0 +1,13 @@
+{
+  "id": "com.alis219.sqlite.viewer",
+  "name": "SQLite Viewer",
+  "version": "1.0.4",
+  "author": "AliS219",
+  "description": "A simple SQLite3 database viewer for Acode editor.",
+  "main": "main.js",
+  "icon": "icon.png",
+  "readme": "readme.md",
+  "changelog": "changelogs.md",
+  "minVersionCode": 200,
+  "price": 0
+}
